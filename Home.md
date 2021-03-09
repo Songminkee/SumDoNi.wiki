@@ -1,11 +1,12 @@
 # API
 - 로그인API
   - 회원 가입 API
-- [외상자 등록 API](https://github.com/Songminkee/Customer_face_recognition/wiki/%EC%99%B8%EC%83%81%EC%9E%90-%EC%A1%B0%ED%9A%8C-API)
+- 외상자 등록 API
   - 얼굴 인식 모델 호출 API
   - feature 등록 API
-- 외상자 조회 API
-  - 외상자 리스트 반환 API
-  - 동영상 반환 API
+- [외상자 조회](https://github.com/Songminkee/Customer_face_recognition/wiki/%EC%99%B8%EC%83%81%EC%9E%90-%EC%A1%B0%ED%9A%8C-API)
+  - [외상자 목록 API](https://github.com/Songminkee/Customer_face_recognition/wiki/%EC%99%B8%EC%83%81%EC%9E%90-%EC%A1%B0%ED%9A%8C-API#%EC%99%B8%EC%83%81%EC%9E%90-%EB%AA%A9%EB%A1%9D-api)
+  - [외상자 방문기록 API](https://github.com/Songminkee/Customer_face_recognition/wiki/%EC%99%B8%EC%83%81%EC%9E%90-%EC%A1%B0%ED%9A%8C-API#%EC%99%B8%EC%83%81%EC%9E%90-%EB%B0%A9%EB%AC%B8%EA%B8%B0%EB%A1%9D-api)
+  - [동영상 반환 API](https://github.com/Songminkee/Customer_face_recognition/wiki/%EC%99%B8%EC%83%81%EC%9E%90-%EC%A1%B0%ED%9A%8C-API#%EB%8F%99%EC%98%81%EC%83%81-%EB%B0%98%ED%99%98-api)
 - Tracking API
   - tracking On/Off API
