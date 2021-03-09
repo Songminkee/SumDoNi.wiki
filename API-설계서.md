@@ -1,2 +1,11 @@
 # API
-- 
+- 로그인API
+  - 회원 가입 API
+- 외상자 등록 API
+  - 얼굴 인식 모델 호출 API
+  - feature 등록 API
+- 외상자 조회 API
+  - 외상자 리스트 반환 API
+  - 동영상 반환 API
+- Tracking API
+  - tracking On/Off API
