@@ -1,1 +1,11 @@
-Welcome to the Customer_face_recognition wiki!
+# API
+- 로그인API
+  - 회원 가입 API
+- [외상자 등록 API](https://github.com/Songminkee/Customer_face_recognition/wiki/%EC%99%B8%EC%83%81%EC%9E%90-%EC%A1%B0%ED%9A%8C-API)
+  - 얼굴 인식 모델 호출 API
+  - feature 등록 API
+- 외상자 조회 API
+  - 외상자 리스트 반환 API
+  - 동영상 반환 API
+- Tracking API
+  - tracking On/Off API
