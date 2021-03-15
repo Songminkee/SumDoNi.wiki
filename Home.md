@@ -9,4 +9,6 @@
   - [외상자 방문기록 API](https://github.com/Songminkee/Customer_face_recognition/wiki/%EC%99%B8%EC%83%81%EC%9E%90-%EC%A1%B0%ED%9A%8C-API#%EC%99%B8%EC%83%81%EC%9E%90-%EB%B0%A9%EB%AC%B8%EA%B8%B0%EB%A1%9D-api)
   - [동영상 반환 API](https://github.com/Songminkee/Customer_face_recognition/wiki/%EC%99%B8%EC%83%81%EC%9E%90-%EC%A1%B0%ED%9A%8C-API#%EB%8F%99%EC%98%81%EC%83%81-%EB%B0%98%ED%99%98-api)
 - ### Tracking API
-  - tracking On/Off API
+  - [Tracking API](https://github.com/Songminkee/Customer_face_recognition/wiki/Tracking-API#tracking-api)
+  - [Tracking On API](https://github.com/Songminkee/Customer_face_recognition/wiki/Tracking-API#tracking-on-api)
+  - [Tracking Off API](https://github.com/Songminkee/Customer_face_recognition/wiki/Tracking-API#tracking-off-api)
