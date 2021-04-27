@@ -6,7 +6,7 @@
 
 - ### [Borrower Registration API](https://github.com/Songminkee/Customer_face_recognition/wiki/Borrower-Registration-API)
   - [Borrower Registration Page API](https://github.com/Songminkee/SumDoNi/wiki/Borrower-Registration-API#borrower-registration-page-api)
-  - [Face Recognition API](https://github.com/Songminkee/SumDoNi/wiki/Borrower-Registration-API#borrower-registration-page-api)
+  - [Face Recognition API](https://github.com/Songminkee/SumDoNi/wiki/Borrower-Registration-API#face-recognition-api)
   - [Feature Registration API](https://github.com/Songminkee/SumDoNi/wiki/Borrower-Registration-API#borrower-registration-page-api)
 
 - ### [외상자 조회](https://github.com/Songminkee/Customer_face_recognition/wiki/%EC%99%B8%EC%83%81%EC%9E%90-%EC%A1%B0%ED%9A%8C-API)
