@@ -18,7 +18,7 @@ GET /registration
 ```http
 POST /registration/face_recognition
 ```
-| Parameter | Description | Type|
+| Parameter | Description | Type |
 | --------- | ----------- | ----------- |
 | `img` | 얼굴 인식에 사용할 이미지 |`str`|
 <br>
@@ -31,7 +31,9 @@ POST /registration/face_recognition
 ```http
 GET /registration/save_face
 ```
-| Parameter | Description | Type|
+| Parameter | Description | Type |
 | --------- | ----------- | ----------- |
-| `bid` | 외상자의 id |`int`|
-| `tid` | 방문 기록 id |`int`|
+| `b_name` | 저장할 외상자의 이름 | `str` |
+| `images` | 선택된 이미지 번호 | `str` |
+| `hidden_image` | 인식된 얼굴 이미지 목록 | `str` |
+| `origin_img` | 얼굴 인식에 사용한 원본 이미지 | `str` |
