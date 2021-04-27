@@ -4,7 +4,7 @@
   - [Logout API](https://github.com/Songminkee/Customer_face_recognition/wiki/User-API#logout-api)
   - [SingUp API](https://github.com/Songminkee/Customer_face_recognition/wiki/User-API#singup-api)
 
-- ### [Borrower Registration API]()
+- ### [Borrower Registration API](https://github.com/Songminkee/Customer_face_recognition/wiki/Borrower Registration API)
   - [Borrower Registration Page API]
   - [Face Recognition API]
   - [Feature Registration API]
